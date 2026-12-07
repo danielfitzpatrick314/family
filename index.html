@@ -35,7 +35,7 @@
   html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink); font-family: var(--sans); }
   main { min-height: 100%; display: grid; place-items: center; padding: 40px 22px; }
   .card { width: min(440px, 100%); text-align: center; }
-  .fan { width: 220px; height: auto; display: block; margin: 0 auto 26px; }
+  .tree { width: 260px; height: auto; display: block; margin: 0 auto 22px; }
   h1 { font: 600 clamp(30px, 6vw, 40px)/1.08 var(--serif); letter-spacing: -.01em; margin: 0 0 10px; }
   p.sub { font: italic 19px/1.45 var(--serif); color: var(--muted); margin: 0 0 30px; }
   form { display: flex; gap: 8px; }
@@ -53,15 +53,7 @@
 <body>
 <main>
   <div class="card">
-    <svg class="fan" viewBox="-110 -112 220 122" aria-hidden="true">
-      <g fill="none" stroke-width="15" stroke-linecap="butt">
-        <path d="M-96 0 A96 96 0 0 1 0 -96" stroke="#9fc3a8"/><path d="M0 -96 A96 96 0 0 1 96 0" stroke="#a9bde0"/>
-        <path d="M-74 0 A74 74 0 0 1 -52 -52" stroke="#c9dccc"/><path d="M-52 -52 A74 74 0 0 1 0 -74" stroke="#e6cf9e"/>
-        <path d="M0 -74 A74 74 0 0 1 52 -52" stroke="#bccbea"/><path d="M52 -52 A74 74 0 0 1 74 0" stroke="#e2b9bc"/>
-        <path d="M-52 0 A52 52 0 0 1 0 -52" stroke="#6fa57f"/><path d="M0 -52 A52 52 0 0 1 52 0" stroke="#7d9fd4"/>
-      </g>
-      <circle cx="0" cy="0" r="24" fill="#fff" stroke="#2c5a44" stroke-width="2.5"/>
-    </svg>
+    <img class="tree" src="tree.svg" alt="" width="260">
     <h1>The Fitzpatrick &amp; Nadeau families</h1>
     <p class="sub">Our story, from the farms of Mourne and the founders of New France to the Hudson valley.</p>
     <form id="f" autocomplete="off">
