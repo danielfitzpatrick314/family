@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fitzpatrick &amp; Nadeau families</title>
+<meta name="description" content="Our family story, from the farms of Mourne and the founders of New France to the Hudson valley. Pick your name and start reading.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fbfaf6">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Our Family Story">
+<meta property="og:url" content="https://danielfitzpatrick314.github.io/family/">
+<meta property="og:title" content="The Fitzpatrick &amp; Nadeau families">
+<meta property="og:description" content="Our family story, from the farms of Mourne and the founders of New France to the Hudson valley. Pick your name and start reading.">
+<meta property="og:image" content="https://danielfitzpatrick314.github.io/family/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A fan chart of the family's generations in soft greens, golds and blues, beside the title The Fitzpatrick &amp; Nadeau families.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Fitzpatrick &amp; Nadeau families">
+<meta name="twitter:description" content="Our family story, from the farms of Mourne and the founders of New France to the Hudson valley.">
+<meta name="twitter:image" content="https://danielfitzpatrick314.github.io/family/og.png">
+
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #fbfaf6; --ink: #1f1c18; --muted: #6f675b; --rule: #e6e1d6; --accent: #2c5a44;
+    --serif: "Source Serif 4", Georgia, serif; --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+  main { min-height: 100%; display: grid; place-items: center; padding: 40px 22px; }
+  .card { width: min(440px, 100%); text-align: center; }
+  .fan { width: 220px; height: auto; display: block; margin: 0 auto 26px; }
+  h1 { font: 600 clamp(30px, 6vw, 40px)/1.08 var(--serif); letter-spacing: -.01em; margin: 0 0 10px; }
+  p.sub { font: italic 19px/1.45 var(--serif); color: var(--muted); margin: 0 0 30px; }
+  form { display: flex; gap: 8px; }
+  input { flex: 1; min-width: 0; height: 48px; border: 1px solid #d8d1c2; border-radius: 10px; padding: 0 14px; font: 17px var(--sans); background: #fff; color: var(--ink); outline: none; }
+  input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(44,90,68,.12); }
+  button { height: 48px; padding: 0 20px; border: 0; border-radius: 10px; background: var(--accent); color: #fff; font: 600 16px var(--sans); cursor: pointer; }
+  button:disabled { opacity: .6; cursor: default; }
+  .msg { min-height: 22px; margin-top: 12px; font-size: 14.5px; color: var(--muted); }
+  .msg.bad { color: #9a3b2e; }
+  .fine { margin-top: 34px; font-size: 13px; color: #8a8275; line-height: 1.5; }
+  @keyframes shake { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
+  form.no { animation: shake .35s; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <svg class="fan" viewBox="-110 -112 220 122" aria-hidden="true">
+      <g fill="none" stroke-width="15" stroke-linecap="butt">
+        <path d="M-96 0 A96 96 0 0 1 0 -96" stroke="#9fc3a8"/><path d="M0 -96 A96 96 0 0 1 96 0" stroke="#a9bde0"/>
+        <path d="M-74 0 A74 74 0 0 1 -52 -52" stroke="#c9dccc"/><path d="M-52 -52 A74 74 0 0 1 0 -74" stroke="#e6cf9e"/>
+        <path d="M0 -74 A74 74 0 0 1 52 -52" stroke="#bccbea"/><path d="M52 -52 A74 74 0 0 1 74 0" stroke="#e2b9bc"/>
+        <path d="M-52 0 A52 52 0 0 1 0 -52" stroke="#6fa57f"/><path d="M0 -52 A52 52 0 0 1 52 0" stroke="#7d9fd4"/>
+      </g>
+      <circle cx="0" cy="0" r="24" fill="#fff" stroke="#2c5a44" stroke-width="2.5"/>
+    </svg>
+    <h1>The Fitzpatrick &amp; Nadeau families</h1>
+    <p class="sub">Our story, from the farms of Mourne and the founders of New France to the Hudson valley.</p>
+    <form id="f" autocomplete="off">
+      <input id="p" type="password" placeholder="Family passcode" aria-label="Family passcode" autocapitalize="none" autocorrect="off" spellcheck="false">
+      <button id="go">Open</button>
+    </form>
+    <div class="msg" id="m"></div>
+    <div class="fine">This is a private family site. Ask the family for the passcode.</div>
+  </div>
+</main>
+<script>
+(async () => {
+  const $ = s => document.querySelector(s), f = $("#f"), p = $("#p"), m = $("#m"), go = $("#go");
+  const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  let box = null;
+  const load = async () => box || (box = await (await fetch("family.enc.json", { cache: "no-cache" })).json());
+  async function open(pass, quiet) {
+    const b = await load();
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass.trim().toLowerCase()), "PBKDF2", false, ["deriveKey"]);
+    const key = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64(b.salt), iterations: b.iter, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+    let html;
+    try { html = new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(b.iv) }, key, b64(b.ct))); }
+    catch (e) { return false; }
+    try { localStorage.setItem("family-pass", pass); } catch (e) {}
+    document.open(); document.write(html); document.close();
+    return true;
+  }
+  let saved = null; try { saved = localStorage.getItem("family-pass"); } catch (e) {}
+  if (saved) { m.textContent = "Opening…"; if (await open(saved, true)) return; m.textContent = ""; try { localStorage.removeItem("family-pass"); } catch (e) {} }
+  p.focus();
+  f.onsubmit = async e => {
+    e.preventDefault(); if (!p.value.trim()) return;
+    go.disabled = true; m.className = "msg"; m.textContent = "Opening…";
+    const ok = await open(p.value).catch(() => false);
+    if (!ok) { go.disabled = false; m.className = "msg bad"; m.textContent = "That's not it. Check with the family and try again."; f.classList.remove("no"); void f.offsetWidth; f.classList.add("no"); p.select(); }
+  };
+})();
+</script>
+</body>
+</html>
